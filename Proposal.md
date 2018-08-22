@@ -11,6 +11,7 @@ Identify and describe the work to be done in order to achieve the project aims. 
 * Prototype & Evaluation (Week 10)
 * Iteration & Evaluation (Week 11 & 12)
 * Final Prototype (Week 13)
+
 To assist you in generating a plan of work: You will be aiming to produce a proof-of-concept prototype at the end of the semester. A “proof-of-concept” prototype balances function and simulation in such a way as to enable users to fully understand the interactivity, purpose and usage of your solution. When considering your prototype, you should frame it according to what you want to learn about your domain/problem space. At the end of the semester, your prototype should have undergone at least one evaluation with the target audience prior to final delivery at the showcase. 
 # Team 
 Introduce the members of the team. Each team member should reflect on their strengths and weaknesses and describe what they hope to achieve through working on the project. It is not necessary here to list out skills & capabilities; rather each team member should be considering their aspirations & goals for their learning through the project. It is important to note that a team member’s strengths should not necessarily define their role or duties. This project is a learning opportunity and duties in the team should be assigned on that basis, not on the existing strengths of each person. 
