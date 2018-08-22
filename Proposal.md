@@ -22,5 +22,3 @@ Strengths within the team - in skills, knowledge, experience, access, attitudes,
 * Challenges around the project - concept, domain, access etc
 * Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity.
 * Responses - how others might respond to the project
-# Tags
-Tag your proposed idea with 4 key concepts from social and mobile lectures (e.g. awareness, Collaboration, CSCW)  and 4 keywords that identify your domain/themes. These tags will be used to categorise the projects across the cohort.
